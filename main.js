@@ -1,6 +1,23 @@
-var num1 = prompt("Enter First Number");
-var num2 = prompt("Enter Second Number");
+var num1 = +prompt("Enter Your Obtained Marks")
+var num2 = +prompt("Enter Total Marks")
+var Percentage = (num1/num2 * 100)
 
-var result = (num1 / num2) * 100;
+ if (Percentage  >= 90 && Percentage  <= 100) {
+    grade = "A+";
+  } else if (Percentage  >= 80) {
+    grade = "A";
+  } else if (Percentage  >= 70) {
+    grade = "B";
+  } else if (Percentage  >= 60) {
+    grade = "C";
+  } else if (Percentage  >= 50) {
+    grade = "D";
+  } else if (Percentage  >= 0) {
+    grade = "F (Fail)";
+  } else {
+    alert("Invalid marks entered!");
+  }
 
-alert("Percentage: " + result + "%");
+  if (grade) {
+    alert("Your Percentage : " + Percentage  + "\nYour Grade: " + grade);
+  }
